@@ -5,4 +5,4 @@
 #
 # The rulesets it applies (p/python and the rest) are fetched from the
 # Semgrep registry on each run and are not pinned; the report names them.
-FROM semgrep/semgrep:1.187.0@sha256:0c8dfa7aa1ca8c50233ec9110e8cd88d139dedd603d56507493f74c6f4b3e062
+FROM semgrep/semgrep:1.188.0@sha256:6b9720fe4840fd9469f9189ce61a8cfa5ff6200c786e7ef5a822c3ec58f880c8
