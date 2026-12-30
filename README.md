@@ -89,7 +89,7 @@ retires in October 2026.
 - Windows.
 - The desktop application you want to drive. Tested against Microsoft 365
   x64; 2016 and newer expected to work.
-- Python 3.10 or newer. Tested on 3.14.
+- Python 3.11 or newer. Tested on 3.14.
 - `pywin32`, installed as a dependency.
 
 ### Trust access to the VBA project object model
